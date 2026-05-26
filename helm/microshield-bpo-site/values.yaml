@@ -5,7 +5,7 @@ namespace:
 replicaCount: 2
 
 image:
-  repository: microshield-bpo-site
+  repository: dikshakamble12/microshield-bpo-site
   pullPolicy: IfNotPresent
   tag: "latest"
 
@@ -22,7 +22,7 @@ podSecurityContext: {}
 securityContext: {}
 
 secret:
-  enabled: true
+  enabled: false
   name: ""
   data: {}
   stringData: {}

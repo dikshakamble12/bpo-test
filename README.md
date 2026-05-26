@@ -29,6 +29,15 @@ The `npm test` command runs the build first and then checks that the generated `
 - Update colors, spacing, and responsive behavior in `assets/css/styles.css`
 - Connect the contact form to an API or CRM in `assets/js/main.js`
 
+## CI/CD
+
+The GitHub Actions workflow builds, tests, and publishes the Docker image to DockerHub. Add these repository secrets before running it:
+
+- `DOCKERHUB_USERNAME`
+- `DOCKERHUB_TOKEN`
+
+The Helm chart defaults to the image `dikshakamble12/microshield-bpo-site:latest`. Update `helm/microshield-bpo-site/values.yaml` if your DockerHub username or image repository is different.
+
 
 # DevOps points
 
